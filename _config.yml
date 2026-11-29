@@ -1,0 +1,16 @@
+# GitHub Pages の設定。
+#
+# サポートとプライバシーポリシーの公開 URL が要る（App Store の提出用）。
+# アプリ本体はサーバーを持たないので、ページだけをこのリポジトリから出す。
+#
+# **このリポジトリは公開される。アプリのソースや申請メモを入れないこと。**
+#
+# 公開URL: https://hobcraft.github.io/tokikasane/
+title: ときかさね
+description: 同じ場所の「あの頃」と「今」の写真を、ぴったり重ねて見比べる iPhone アプリ
+lang: ja
+
+theme: jekyll-theme-primer
+
+exclude:
+  - README.md
