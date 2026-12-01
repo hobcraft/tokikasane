@@ -62,7 +62,7 @@ permalink: /support/
 
 ### 英語には対応していますか
 
-いまは日本語だけです。
+バージョン 1.0.1 から英語に対応しています（英語での名前は Yearlap）。iPhone の言語が英語のときは英語で表示されます。[English page]({{ site.baseurl }}/en/)
 
 ## 動作環境
 

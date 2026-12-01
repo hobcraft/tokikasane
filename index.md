@@ -33,3 +33,4 @@ iOS 17.0 以上の iPhone。
 
 - [サポート・よくある質問]({{ site.baseurl }}/support/)
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
+- [English (Yearlap)]({{ site.baseurl }}/en/)
