@@ -6,8 +6,6 @@ permalink: /en/privacy/
 
 # Yearlap Privacy Policy
 
-Last updated: December 1, 2026
-
 Yearlap ("the app") does not collect your personal information.
 
 ## Information we don't collect
@@ -49,10 +47,12 @@ Since the app sends no information off your device, nothing is shared with third
 
 ## Changes to this policy
 
-If this policy changes, this page will be updated along with the date above.
+If this policy changes, this page will be updated along with the date below.
 
 ## Contact
 
 Provider: hobcraft
 
 See the [support page]({{ site.baseurl }}/en/support/).
+
+Last updated: December 1, 2026
