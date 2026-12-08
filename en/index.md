@@ -4,8 +4,6 @@ title: Yearlap
 permalink: /en/
 ---
 
-[← All apps by hobcraft](https://hobcraft.github.io/en/)
-
 # Yearlap
 
 An iPhone app that lines up an old photo and a new one of the same place, so you can compare "then" and "now". Drag the divider and the years slide past.
@@ -35,6 +33,4 @@ iPhone with iOS 17.0 or later.
 
 - [Support and FAQ]({{ site.baseurl }}/en/support/)
 - [Privacy Policy]({{ site.baseurl }}/en/privacy/)
-- [日本語]({{ site.baseurl }}/)
 
-<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>

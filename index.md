@@ -4,8 +4,6 @@ title: ときかさね
 permalink: /
 ---
 
-[← hobcraft のアプリ一覧](https://hobcraft.github.io/)
-
 # ときかさね
 
 同じ場所で撮った「あの頃」と「今」の写真を、ぴったり重ねて見比べる iPhone アプリです。境目を指で動かすと、あの頃と今が入れ替わります。
@@ -37,4 +35,3 @@ iOS 17.0 以上の iPhone。
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
 - [English (Yearlap)]({{ site.baseurl }}/en/)
 
-<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>
