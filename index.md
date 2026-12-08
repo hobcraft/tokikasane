@@ -12,6 +12,14 @@ permalink: /
 
 **処理はすべて iPhone の中で行います。** 本アプリが写真を送信することはありません。アカウント登録も広告もありません。
 
+<div class="shots">
+  <img src="{{ site.baseurl }}/assets/1_home.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/2_compare.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/4_export.png" alt="" loading="lazy">
+</div>
+
+ほかの画面は [App Store](https://apps.apple.com/jp/app/id6840516904) で見られます。
+
 ## できること
 
 - **自分で2枚選ぶ**: 同じ場所で撮った写真を2枚選ぶと、建物の角や窓、道の線などを手がかりに、新しい写真を古い写真に自動で重ねます
